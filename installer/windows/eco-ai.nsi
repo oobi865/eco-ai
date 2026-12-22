@@ -21,6 +21,18 @@ RequestExecutionLevel user
 SetCompressor /SOLID lzma
 
 !define MUI_ABORTWARNING
+; Park theme (same park as the macOS DMG background): welcome/finish side
+; image + header strip, cropped from installer/macos/background.png artwork.
+; Bitmaps sit next to this .nsi file; NSIS MUI sizes: 164x314 and 150x57.
+!define MUI_WELCOMEFINISHPAGE_BITMAP "welcome.bmp"
+!define MUI_UNWELCOMEFINISHPAGE_BITMAP "welcome.bmp"
+!define MUI_HEADERIMAGE
+!define MUI_HEADERIMAGE_BITMAP "header.bmp"
+!define MUI_HEADERIMAGE_UNBITMAP "header.bmp"
+!define MUI_WELCOMEPAGE_TITLE "Welcome to eco.ai"
+!define MUI_WELCOMEPAGE_TEXT "Smarter AI. Less energy. One ecosystem.$\r$\n$\r$\nThis wizard will plant eco.ai on your computer - in the park, not in a boring grey box.$\r$\n$\r$\nClick Next to continue."
+!define MUI_FINISHPAGE_TITLE "eco.ai is planted!"
+!define MUI_FINISHPAGE_TEXT "eco.ai has been installed. Leafy is home. Click Finish to close this wizard."
 !insertmacro MUI_PAGE_WELCOME
 !insertmacro MUI_PAGE_DIRECTORY
 !insertmacro MUI_PAGE_INSTFILES
