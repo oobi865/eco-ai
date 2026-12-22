@@ -1,0 +1,32 @@
+# Dependencies & build output
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+
+# Built installers (attach to GitHub Releases, never commit)
+*.dmg
+*.exe
+*.msi
+*.app/
+
+# Signing material — NEVER commit certificates or keys
+*.p12
+*.pfx
+*.cer
+*.crt
+*.key
+*.pem
+.env
+.env.*
+
+# Logs & OS noise
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
