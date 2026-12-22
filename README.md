@@ -7,11 +7,22 @@ Real starter code for building **eco.ai / e.ai** as a desktop app:
   path, following the arrow, into **Applications** — like planting the app.
   Then macOS shows *“Preparing to copy…”* while it copies. Eject the DMG,
   launch from Applications.
-- **Windows:** `.exe` — a normal NSIS installer wizard (Next → Install →
-  Finish), with Start Menu / Desktop shortcuts and an uninstaller.
+- **Windows:** `.exe` — an NSIS installer wizard (Next → Install → Finish)
+  with the **same park theme** 🌳: park side image on Welcome/Finish
+  (`installer/windows/welcome.bmp`, 164×314) and a park header strip
+  (`installer/windows/header.bmp`, 150×57), plus Start Menu / Desktop
+  shortcuts and an uninstaller.
 
-> **Honest status:** This is starter *code*, not a finished product.
-> No `.dmg` or `.exe` binary has been built, signed, or notarized yet.
+> **Honest status:** Starter build, not a finished product. On 2026-12-22
+> both installers were actually built on Linux and verified:
+> `dist/eco.ai-0.1.0-setup.exe` (266 KB, real NSIS PE32 installer with park
+> welcome/header bitmaps, packaging a Leafy placeholder app) and
+> `dist/eco.ai-0.1.0.dmg` (2.2 MB, Linux-built HFS+/ISO disk image with
+> eco.ai.app placeholder bundle, Applications symlink and park background).
+> Neither is signed/notarized; the DMG is not an Apple UDIF image, so the
+> proper drag-to-Applications DMG still needs macOS
+> (`scripts/build-macos-dmg.sh`) or the GitHub Actions macOS job. The app
+> payload is a placeholder until the Tauri app is built.
 > The eco.ai names/domains are not verified as owned or trademark-cleared.
 > Do not distribute installers publicly until the app is real, the name is
 > cleared, and signing is done (see `docs/SIGNING.md`).
@@ -47,7 +58,9 @@ eco-ai-desktop-installers/
 ├── installer/macos/
 │   └── background.png         ← park DMG background (1320×800, drag path)
 ├── installer/windows/
-│   └── eco-ai.nsi             ← NSIS installer definition
+│   ├── eco-ai.nsi             ← NSIS installer definition (park theme)
+│   ├── welcome.bmp            ← park Welcome/Finish side image 164×314
+│   └── header.bmp             ← park wizard header strip 150×57
 ├── docs/
 │   └── SIGNING.md             ← Apple Developer ID + Windows code signing
 └── .github/workflows/
