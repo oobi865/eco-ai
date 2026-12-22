@@ -1,0 +1,39 @@
+TODO — LICENSE NOT CHOSEN YET
+
+Copyright (c) 2026 Ahmed A Hakami. All rights reserved until a license
+is chosen.
+
+DECISION NOTE FOR AHMAD (delete this file's contents and replace with the
+chosen license text before any public GitHub release):
+
+No license has been selected for eco.ai yet, and nobody should choose one
+for you. Until you pick, the default is "all rights reserved": people may
+look at public code, but they have no permission to copy, modify, or
+redistribute it.
+
+Options to decide between (discuss before choosing):
+
+1. Proprietary / all rights reserved
+   - Keep full control; publish installers, not source. GitHub repo can
+     stay private, or public for issues/downloads only.
+
+2. MIT License
+   - Very permissive: anyone can use, copy, modify, and sell the code,
+     including in closed-source products, as long as they keep the
+     copyright notice. Simple and popular for starter code.
+
+3. Apache License 2.0
+   - Like MIT, plus an explicit patent grant from contributors and
+     trademark protection language. Common for company-led open source.
+
+4. GPL-3.0 (copyleft)
+   - Anyone who distributes a modified version must share their source
+     under the same license. Keeps derivatives open, but some companies
+     avoid it.
+
+Things to weigh: Do you want others building on eco.ai? Do you plan to
+sell subscriptions (possible under every option above)? Patent plans?
+Trademark/name protection is separate from the code license.
+
+TODO(Ahmad): choose one, then replace this file with the full official
+license text (GitHub offers templates when creating/editing LICENSE).
