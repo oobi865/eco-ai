@@ -2,9 +2,11 @@
 
 Real starter code for building **eco.ai / e.ai** as a desktop app:
 
-- **macOS:** `.dmg` — open it, drag **eco.ai.app** to **Applications**, then
-  macOS shows *“Preparing to copy…”* while it copies. Eject the DMG, launch
-  from Applications.
+- **macOS:** `.dmg` — open it and you land in a little **park** 🌳
+  (`installer/macos/background.png`): drag **eco.ai.app** along the park
+  path, following the arrow, into **Applications** — like planting the app.
+  Then macOS shows *“Preparing to copy…”* while it copies. Eject the DMG,
+  launch from Applications.
 - **Windows:** `.exe` — a normal NSIS installer wizard (Next → Install →
   Finish), with Start Menu / Desktop shortcuts and an uninstaller.
 
@@ -42,6 +44,8 @@ eco-ai-desktop-installers/
 ├── scripts/
 │   ├── build-macos-dmg.sh     ← create-dmg / hdiutil, drag-to-Applications
 │   └── build-windows-exe.ps1  ← runs NSIS (makensis) on Windows
+├── installer/macos/
+│   └── background.png         ← park DMG background (1320×800, drag path)
 ├── installer/windows/
 │   └── eco-ai.nsi             ← NSIS installer definition
 ├── docs/
@@ -81,9 +85,13 @@ npm run build:dmg          # wraps it in a drag-to-Applications .dmg
 # → dist/eco.ai-0.1.0.dmg
 ```
 
-Open the `.dmg`: eco.ai.app on the left, an arrow, **Applications** on the
-right. Drag the app onto Applications — macOS shows *“Preparing to copy…”*,
-copies it, and then you eject the DMG and launch eco.ai from Applications.
+Open the `.dmg`: a park background, eco.ai.app on the left, an arrow along
+the path, **Applications** on the right, and “Drag eco.ai to Applications”
+at the top. Why a park? eco.ai is the eco-friendly AI — calm, green, and
+the drag feels like planting Leafy in its new home instead of installing
+boring software. Drag the app onto Applications — macOS shows
+*“Preparing to copy…”*, copies it, and then you eject the DMG and launch
+eco.ai from Applications.
 
 ## Build the Windows EXE (on Windows)
 
