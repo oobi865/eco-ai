@@ -2,6 +2,7 @@
 # Run on Windows after:  npm run build:app
 # Result: dist\eco.ai-<version>-setup.exe
 # Requires NSIS:  winget install NSIS.NSIS   (provides makensis.exe)
+# Park theme: installer\windows\welcome.bmp + header.bmp (same park as DMG).
 $ErrorActionPreference = "Stop"
 Set-Location (Join-Path $PSScriptRoot "..")
 
