@@ -1,0 +1,15 @@
+# XcodeGen spec — or create the project manually in Xcode (see TESTFLIGHT.md)
+name: EcoAI
+options: { bundleIdPrefix: com.ahmedhakami }
+targets:
+  EcoAI:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources: [EcoAI]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ahmedhakami.ecoai
+        MARKETING_VERSION: 0.1.0
+        CURRENT_PROJECT_VERSION: 1
+        INFOPLIST_FILE: EcoAI/Info.plist
